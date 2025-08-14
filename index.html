@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles/style.css">
+    <link rel="script" href="">
+    <title>Churrascômetro</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1 id="title">Churrascômetro</h1>
+        <form action="" id="churrascoForm">
+            <input type="number" name="adultos" id="adultos" placeholder="Adultos" min="0" required>
+            <input type="number" name="criancas" id="criancas" placeholder="Crianças" min="0" required>
+            <input type="number" name="horas" id="horas" placeholder="Horas" min="0" required>
+            <button type="submit" id="submitBtn">Calcular</button>
+        </form>
+    </div>
+
+    <div id="resultado">
+        <h2>Para o seu churrasco você vai precisar de:</h2>
+        <p id="carne"></p>
+        <p id="cerveja"></p>
+        <p id="bebida"></p>
+
+    </div>
+
+    <script defer src="./scripts/script.js"></script>
+</body>
+
+</html>
